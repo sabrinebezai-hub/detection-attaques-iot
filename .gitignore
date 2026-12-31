@@ -1,0 +1,4 @@
+*.csv
+!resultats/comparaison.csv
+modeles/
+__pycache__/
